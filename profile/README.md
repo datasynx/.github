@@ -8,4 +8,4 @@ KI-Automatisierung · Individuelle Software · KI-Beratung · KI-Agenten · Digi
 
 [datasynx.ai](https://datasynx.ai) · [LinkedIn](https://www.linkedin.com/company/datasynx) · [hello@datasynx.ai](mailto:hello@datasynx.ai)
 
-datasynx GmbH, Bayerisch Gmain · [English](https://datasynx.ai/en/)
+datasynx GmbH, Bayern
